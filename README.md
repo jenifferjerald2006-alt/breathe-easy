@@ -42,9 +42,7 @@ Responsive design for mobile and laptop.
 - Introduce additional environmental insights.
 - Enhance accessibility and user experience.
 
-👩‍💻 Developed By
-
-Jeniffer Jerald JN
+👩‍💻 Developed By :- Jeniffer Jerald JN
 
 Project Name: Breatheasy
 
