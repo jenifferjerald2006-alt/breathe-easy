@@ -1,4 +1,5 @@
 maker faire kochi - Challenge week 2
+
 🌿 Breath easy – Breathe Better, Live Better
 
 📌 About the Project
@@ -32,7 +33,8 @@ Responsive design for mobile and laptop.
 BLOCK DIAGRAM:-
 <img width="1536" height="1024" alt="WhatsApp Image 2026-12-28 at 7 53 16 PM (1)" src="https://github.com/user-attachments/assets/33f8f3f7-8a66-4d2c-af8a-dc83640ac480" />
 
-  
+PROJECT WORKING DEMO VIDEO:-
+https://drive.google.com/drive/folders/1w7LLRQkRAfEhieHxU7tfSuFmVon_zsj3
 
 🛠️ Technologies Used
 
