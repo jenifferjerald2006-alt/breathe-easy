@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breathe Easy - Air Quality Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌿 BREATHE EASY</h1>
+        <p>Know Your Air, Protect Your Health</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Welcome to Breathe Easy</h2>
+            <p>Monitor air pollution and make healthier choices.</p>
+        </section>
+
+        <section class="search">
+            <h2>Check Air Quality</h2>
+
+            <input type="text" id="city"
+                placeholder="Enter city name">
+
+            <button onclick="getAirQuality()">
+                Search
+            </button>
+
+            <p id="status"></p>
+        </section>
+
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Air Quality Index</h3>
+                <h1 id="aqi">--</h1>
+                <p id="quality">Waiting for data</p>
+            </div>
+
+            <div class="card">
+                <h3>PM2.5</h3>
+                <h1 id="pm25">--</h1>
+                <p>µg/m³</p>
+            </div>
+
+            <div class="card">
+                <h3>PM10</h3>
+                <h1 id="pm10">--</h1>
+                <p>µg/m³</p>
+            </div>
+
+            <div class="card">
+                <h3>Ozone</h3>
+                <h1 id="ozone">--</h1>
+                <p>µg/m³</p>
+            </div>
+
+        </section>
+
+        <section class="advice">
+            <h2>💚 Health Recommendations</h2>
+            <p id="advice">
+                Search for a city to receive health recommendations.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Breathe Easy | Breathe Healthy, Live Healthy 🌍</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
